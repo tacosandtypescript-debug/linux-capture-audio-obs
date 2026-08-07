@@ -1,0 +1,11 @@
+{
+  "name": "linux-capture-audio-obs",
+  "displayName": "Linux Capture Audio for OBS",
+  "version": "0.1.0",
+  "author": "linux-capture-audio-obs contributors",
+  "website": "",
+  "email": "",
+  "obs-studio": "30",
+  "prebuilt": "",
+  "qt6": ""
+}

@@ -1,0 +1,132 @@
+{
+	"name": "Untitled",
+	"sources": [
+		{
+			"prev_ver": 537001985,
+			"name": "App Audio Capture",
+			"uuid": "6f1b2c3d-4e5f-4a6b-8c9d-0e1f2a3b4c5d",
+			"id": "app_audio_capture_pipewire",
+			"versioned_id": "app_audio_capture_pipewire",
+			"settings": {
+				"mode": 0,
+				"match_priority": 0,
+				"target": "pw-play",
+				"apps": [],
+				"except": false
+			},
+			"mixers": 255,
+			"sync": 0,
+			"flags": 0,
+			"volume": 1.0,
+			"balance": 0.5,
+			"enabled": true,
+			"muted": false,
+			"push-to-mute": false,
+			"push-to-mute-delay": 0,
+			"push-to-talk": false,
+			"push-to-talk-delay": 0,
+			"hotkeys": {},
+			"deinterlace_mode": 0,
+			"deinterlace_field_order": 0,
+			"monitoring_type": 0,
+			"private_settings": {}
+		},
+		{
+			"prev_ver": 537001985,
+			"name": "Escena",
+			"uuid": "a1b2c3d4-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+			"id": "scene",
+			"versioned_id": "scene",
+			"settings": {
+				"id_counter": 2,
+				"custom_size": false,
+				"items": [
+					{
+						"name": "App Audio Capture",
+						"source_uuid": "6f1b2c3d-4e5f-4a6b-8c9d-0e1f2a3b4c5d",
+						"visible": true,
+						"locked": false,
+						"rot": 0.0,
+						"scale_ref": {
+							"x": 1920.0,
+							"y": 1080.0
+						},
+						"align": 5,
+						"bounds_type": 0,
+						"bounds_align": 0,
+						"bounds_crop": false,
+						"crop_left": 0,
+						"crop_top": 0,
+						"crop_right": 0,
+						"crop_bottom": 0,
+						"id": 1,
+						"group_item_backup": false,
+						"pos": {
+							"x": 0.0,
+							"y": 0.0
+						},
+						"pos_rel": {
+							"x": 0.0,
+							"y": 0.0
+						},
+						"scale": {
+							"x": 1.0,
+							"y": 1.0
+						},
+						"scale_rel": {
+							"x": 1.0,
+							"y": 1.0
+						},
+						"bounds": {
+							"x": 0.0,
+							"y": 0.0
+						},
+						"bounds_rel": {
+							"x": 0.0,
+							"y": 0.0
+						},
+						"scale_filter": "disable",
+						"blend_method": "default",
+						"blend_type": "normal",
+						"show_transition": {
+							"duration": 300
+						},
+						"hide_transition": {
+							"duration": 300
+						},
+						"private_settings": {}
+					}
+				]
+			},
+			"mixers": 0,
+			"volume": 1.0,
+			"sync": 0,
+			"flags": 0,
+			"private_settings": {}
+		}
+	],
+	"groups": [],
+	"scene_order": [
+		{
+			"name": "Escena"
+		}
+	],
+	"current_scene": "Escena",
+	"current_program_scene": "Escena",
+	"current_transition": "Cut",
+	"transition_duration": 300,
+	"transitions": [
+		{
+			"name": "Cut",
+			"id": "cut_transition",
+			"settings": {}
+		}
+	],
+	"quick_transitions": [],
+	"preview_locked": false,
+	"scaling_enabled": false,
+	"scaling_level": 0,
+	"scaling_off_x": 0.0,
+	"scaling_off_y": 0.0,
+	"modules": {}
+}
